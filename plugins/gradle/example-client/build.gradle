@@ -29,7 +29,7 @@ dependencies {
     implementation "org.apache.httpcomponents:httpclient:4.5.14"
     implementation "javax.validation:validation-api:2.0.1.Final"
 
-    implementation "org.mapstruct:mapstruct:1.6.3"
+    implementation "org.mapstruct:mapstruct:1.7.0"
     annotationProcessor "org.mapstruct:mapstruct-processor:1.6.3"
 
     compileOnly "org.projectlombok:lombok:1.18.48"
